@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "719043592177",
+    "project_id": "venturelink-bb4a8",
+    "storage_bucket": "venturelink-bb4a8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:719043592177:android:963a42a5aa482e39d50e50",
+        "android_client_info": {
+          "package_name": "com.example.venture_link"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATm_5ocbPVbYOnae3B18AcYhWSQf_8Kls"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
